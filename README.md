@@ -1,0 +1,22 @@
+# Tilekin Studio · guide and support
+
+Build connected pixel terrain in Unity. This repository holds the public guides and issue tracker for [Tilekin Studio](https://github.com/Jaryn2/Tilekin-Studio).
+
+![Testing a sloped platform in Tilekin](Playtest.png)
+
+## Start here
+
+Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.1). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
+
+- [Make your first set](Studio8.md)
+- [Edit tiles, motion and palettes](StudioTools.md)
+- [Workshop controls](Workshop.md)
+- [Known limits and common questions](FAQ.md)
+- [Public roadmap](RELEASE-PLAN.md)
+- [Stable downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v7.0.0)
+
+Open **Tools → Tilekin → Studio**. Choose **Examples → Floating Islands → Open editable copy**, then **Tools → Playtest**. Use A and D to run and Space to jump. Click **Edit map** to move a landing.
+
+## Report a problem
+
+Check the [issue list](https://github.com/Jaryn2/Tilekin-Guide/issues) first. Open a [bug report](https://github.com/Jaryn2/Tilekin-Guide/issues/new/choose) with a short description, steps, expected and actual result, platform and versions. Review any diagnostics before posting. This is a public tracker. Keep private project files, account details and receipts out of reports.
