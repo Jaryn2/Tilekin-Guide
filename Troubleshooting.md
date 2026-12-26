@@ -6,7 +6,7 @@ Unity Standard intentionally creates fixed pieces. Choose Tilekin Native in a ne
 
 ## Why does my water stay still?
 
-Check the Timeline and choose a piece with changing pixels. Check that the Tilemap animation frame rate is positive. Turn off Bake static tiles and install Tilemap Extras for moving Standard tiles. Random starts and per-tile speed variation require Native.
+If the animation moves in Play Mode but stops while editing, enable **Tools → Tilekin → Preview animations in Scene**. Check the Timeline and choose a piece with changing pixels. Check that the Tilemap animation frame rate is positive. Turn off Bake static tiles and install Tilemap Extras for moving Standard tiles. Random starts and per-tile speed variation require Native.
 
 ## How do I fix transparent seams?
 

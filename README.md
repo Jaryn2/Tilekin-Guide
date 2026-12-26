@@ -6,8 +6,9 @@ Build connected pixel terrain in Unity. This repository holds the public guides 
 
 ## Start here
 
-Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.6). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
+Use one installer from the [RC downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-rc.1). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. This is a prerelease.
 
+- [RC1 testing results and five-minute walkthrough](https://github.com/Jaryn2/Tilekin-Studio/blob/v8.0.0-rc.1/RC-TESTING.md)
 - [Make your first set](Studio8.md)
 - [Edit tiles, motion and palettes](StudioTools.md)
 - [Workshop controls](Workshop.md)
@@ -15,7 +16,7 @@ Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-St
 - [Public roadmap](RELEASE-PLAN.md)
 - [Stable downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v7.0.0)
 
-**Beta 6** · Choose **New project** on Home. In Advanced, find Variations, Style library, Quality check and Project safety under **Tools**. For fixed pieces without Tilekin scripts choose **Export assistant → Unity set → Unity Standard**.
+**Getting started** · Choose **New project** on Home. In Advanced, find Variations, Style library, Quality check and Project safety under **Tools**. For fixed pieces without Tilekin scripts choose **Export assistant → Unity set → Unity Standard**.
 
 ![Four saved terrain variations](Variations.png)
 
