@@ -15,3 +15,7 @@
 **Where are my drafts?** Guided and Advanced share a draft. Classic stays independent after transfer. Use Home → Projects → History and save permanent assets in your Unity project. Back up before downgrading.
 
 **Are the examples gameplay templates?** They contain terrain, a camera, palettes and design assets. The built-in Playtest simulator stays in the Editor. Verify movement and physics with your own player controller.
+
+**Can I use exported tiles without Tilekin?** Choose Unity Standard for fixed pieces or PNG for artwork. The animated Standard variant still needs Unity Tilemap Extras. A native map keeps its Tilekin dependencies until you replace its references. Check [removal and recovery](Troubleshooting.md) first.
+
+**How do I report an issue?** Open Help → Review diagnostics. Remove private details before copying and use the [public support form](https://github.com/Jaryn2/Tilekin-Guide/issues/new/choose).

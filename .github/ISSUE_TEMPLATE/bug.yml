@@ -24,4 +24,4 @@ body:
     id: report
     attributes:
       label: Optional diagnostics
-      description: Copy from Settings. Review for private information first.
+      description: In Help, select Review diagnostics. Remove private details before copying.
