@@ -6,7 +6,7 @@ Build connected pixel terrain in Unity. This repository holds the public guides 
 
 ## Start here
 
-Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.3). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
+Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.4). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
 
 - [Make your first set](Studio8.md)
 - [Edit tiles, motion and palettes](StudioTools.md)
@@ -15,7 +15,7 @@ Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-St
 - [Public roadmap](RELEASE-PLAN.md)
 - [Stable downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v7.0.0)
 
-Open **Tools → Tilekin → Tutorials** or choose **Tutorials** on Home. Pick **Your first tileset**, **Draw your own tile**, **Animate water** or **Build a Rule Tile**. Follow the highlight or press **Show me** to find the control again.
+Open **Tools → Tilekin → Tutorials** or choose **Tutorials** on Home. Choose from 24 interactive lessons. Try **Terrain → Explore the Workshop** or **Terrain → Make platformer tiles**, then use **Unity → Unity Tile Palette** to export your current Advanced design. Follow the highlight or press **Show me** to find the control again.
 
 ![Tutorial choices](Tutorials.png)
 
