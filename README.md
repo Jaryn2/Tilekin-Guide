@@ -6,7 +6,7 @@ Build connected pixel terrain in Unity. This repository holds the public guides 
 
 ## Start here
 
-Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.2). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
+Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v8.0.0-beta.3). Choose the file ending in your Editor version. In Package Manager use Install package from tarball for a .tgz. Save your project before upgrading. The beta will continue to change.
 
 - [Make your first set](Studio8.md)
 - [Edit tiles, motion and palettes](StudioTools.md)
@@ -15,7 +15,9 @@ Use one installer from the [beta downloads](https://github.com/Jaryn2/Tilekin-St
 - [Public roadmap](RELEASE-PLAN.md)
 - [Stable downloads](https://github.com/Jaryn2/Tilekin-Studio/releases/tag/v7.0.0)
 
-Open **Tools → Tilekin → Studio**. Choose **Start tutorial** or **Tutorial** on Home to follow the highlights. Skip the first step to keep your terrain.
+Open **Tools → Tilekin → Tutorials** or choose **Tutorials** on Home. Pick **Your first tileset**, **Draw your own tile**, **Animate water** or **Build a Rule Tile**. Follow the highlight or press **Show me** to find the control again.
+
+![Tutorial choices](Tutorials.png)
 
 Choose **Examples → Floating Islands → Open editable copy**, then **Tools → Playtest**. Use A and D to run and Space to jump. Click **Edit map** to move a landing.
 
